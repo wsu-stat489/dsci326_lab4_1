@@ -1,0 +1,5 @@
+num_students,days,semester,year,time,duration_minutes,program,course number,max_days
+35,MWF,fall,2015,13,50,stat,180,40
+25,MWF,spring,2016,10,50,stat,270,49
+20,TTh,fall,2015,8,50,dsci,494,27
+20,TTh,spring,2016,8,50,stat,491,32
